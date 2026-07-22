@@ -7,7 +7,7 @@ This case study focuses on the systems I worked on: ChatGPT-powered character in
 **Role:** Senior Engineer  
 **Focus:** AI gameplay systems, Unity multiplayer, designer tools, rapid prototyping  
 **Company:** Campfire, Y Combinator
-**Steam Page** https://store.steampowered.com/app/2976140/Campfire_Cozy_Friends/
+**Steam Page:** https://store.steampowered.com/app/2976140/Campfire_Cozy_Friends/
 
 ---
 
